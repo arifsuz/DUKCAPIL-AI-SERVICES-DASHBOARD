@@ -1264,10 +1264,12 @@ def test_stt():
 
 ## 👥 Author & Contact
 
-**Developer**: DUKCAPIL AI Division  
+**Developer**: Muhamad Nur Arif (LinkedIn: [linkedin.com/in/muhamad-nur-arif](https://www.linkedin.com/in/muhamadnurarif), GitHub: [github.com/muhamadnurarif](https://github.com/arifsuz), Instagram: [@ariftsx](https://www.instagram.com/ariftsx))
 **Version**: 1.0.0  
 **Last Updated**: May 2026  
 **Status**: Production Ready
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
